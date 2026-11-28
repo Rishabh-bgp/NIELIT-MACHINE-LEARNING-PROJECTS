@@ -293,6 +293,8 @@ Use the Information Systems label on issues about the collection. Do not open a 
 
 ## Author
 
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
+
 **Er. Rishabh Aryan**
 M.Tech, Artificial Intelligence and Data Science
 Department of Computer Science and Engineering
